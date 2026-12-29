@@ -1,16 +1,31 @@
-## Hi there 👋
+# Archi Jangiporia
 
-<!--
-**archi-jangiporia/archi-jangiporia** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Artificial Intelligence and Data Science student at Sarvajanik College of Engineering and Technology (SCET), Surat.
 
-Here are some ideas to get you started:
+I have a background in Information Technology and an interest in understanding how software, data and artificial intelligence can be used to solve real-world problems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Education
+- B.Tech – Artificial Intelligence and Data Science, SCET
+- Diploma – Information Technology, Government Polytechnic for Girls, Surat
+
+## Technical Background
+
+- **Programming:** Python, Java, C, C++
+- **Web Development:** HTML, CSS, JavaScript, PHP
+- **Databases:** MySQL, SQLite
+- **Mobile Development:** Flutter, Dart
+
+## Areas I'm Exploring
+
+- Machine Learning
+- Data Science
+- Artificial Intelligence
+- Generative AI
+
+## Current Focus
+
+Strengthening my programming fundamentals, improving my problem-solving ability and developing practical projects to build a deeper understanding of AI and Data Science.
+
+## Connect
+
+- LinkedIn: [Archi Jangiporia](https://www.linkedin.com/in/archi-jangiporia/)
